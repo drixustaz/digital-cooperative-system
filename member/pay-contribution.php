@@ -173,7 +173,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         <div class="topbar">
             <div>
                 <h4>Pay Contribution</h4>
-                <h6>Record the amount you want to contribute</h6>
+                <h6>Record the amount you want to fcontribute</h6>
             </div>
         </div>
 
